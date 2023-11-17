@@ -1,0 +1,48 @@
+## Svelte project installeren
+
+Ik ben weer begonnen met het opzetten van een svelte project, dit ging redelijk soepel. Om het project te installeren heb ik de documentatie van svelte gebruikt.
+
+<img width="300" alt="Schermafbeelding 2023-11-15 om 16 46 36" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/308c42a0-3935-423f-8fee-27cad977e5a2">
+
+
+## Component Personen
+
+Hier heb ik mijn component aangemaakt, met de naam personen. 
+<img width="234" alt="Schermafbeelding 2023-11-17 om 09 46 56" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/d51124e2-6381-4257-a045-13ee2bf9c367">
+
+Vervolgens heb ik mijn component geïmporteerd.
+<img width="592" alt="Schermafbeelding 2023-11-17 om 09 47 18" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/e5ab559d-0bc3-47cf-84bf-9bb6239b4efa">
+
+## Custom properties
+
+Verder heb ik gebruik gemaakt van een aantal custom properties, die stonden nog in ons oude project. 
+
+```css
+:root {
+    /* Animaties */
+    --animation-default: 0.2s;
+
+    /* Eenheden */
+    --unit-deca: 10rem;
+    --unit-large: 2rem;
+    --unit-default: 1rem;
+    --unit-small: 0.5rem;
+    --unit-micro: 0.25rem;
+    --unit-nano: 0.125rem;
+    --unit-pico: .5px;
+
+    /* Kleuren */
+    --color-primary: #121212;
+    --color-primary-50: #495057;
+    --color-secundary: #f7f7f7;
+    --color-secundary-pure: #fff;
+    --color-accent-100: #aaa;
+    --color-accent-75: #f0eded;
+    --color-accent-50: #f0f0eb;
+    --color-blue: #0594c6;
+
+    /* Schaduwen  */
+    --shadow-default: 0px 2px 8px rgba(135, 135, 135, 0.1), 0px 4px 4px -2px rgba(135, 135, 135, 0.12), 0px 8px 16px -4px rgba(0, 0, 0, 0.2);
+
+}
+```

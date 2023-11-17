@@ -54,3 +54,38 @@ Verder heb ik gebruik gemaakt van een aantal custom properties, die stonden nog 
 
 }
 ```
+
+## Animatie
+
+Voor de beschrijving van de personen pagina heb ik een animatie gemaakt. Zodra je hovered over de titel, komt de beschrijving tevoorschijn. 
+
+Code die hiervoor is gebruikt:
+
+```html
+	<article class="persoon_beschrijving">
+		<h2 class="beschrijving_titel">Mijn werk en hobbies ▼</h2>
+		<p class="beschrijving">
+			Kom in je kracht en krijg inzichten in jezelf. Vind je balans en je eigen wijsheid door middel
+			van coaching, counselling, werken met dromen, dagdroom therapie, hypnose, etc. Kom langs voor
+			een gratis intake en kennismaking.
+		</p>
+	</article>
+```
+
+```css
+	.beschrijving_titel {
+		font-size: 22px;
+		text-align: left;
+        cursor: pointer;
+	}
+
+	.beschrijving {
+        display: none;
+		font-size: 16px;
+		text-align: left;
+	}
+
+    .beschrijving_titel:hover + .beschrijving {
+        display: block;
+    }
+```

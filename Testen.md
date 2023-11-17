@@ -1,5 +1,10 @@
 ## Responsive
 
+<img width="250" alt="Schermafbeelding 2023-11-17 om 10 34 22" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/ed9266b1-967f-4e0d-8358-3a534621205e">
+
+<img width="250" alt="Schermafbeelding 2023-11-17 om 10 34 42" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/63e7dbb2-9d09-4e5b-95b0-b8f8a3cdf9a9">
+
+
 
 ## Performance
 

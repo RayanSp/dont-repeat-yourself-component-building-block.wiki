@@ -8,10 +8,18 @@ Ik ben weer begonnen met het opzetten van een svelte project, dit ging redelijk 
 ## Component Personen
 
 Hier heb ik mijn component aangemaakt, met de naam personen. 
+
 <img width="234" alt="Schermafbeelding 2023-11-17 om 09 46 56" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/d51124e2-6381-4257-a045-13ee2bf9c367">
 
 Vervolgens heb ik mijn component geïmporteerd.
-<img width="592" alt="Schermafbeelding 2023-11-17 om 09 47 18" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/e5ab559d-0bc3-47cf-84bf-9bb6239b4efa">
+
+```html
+<script>
+    	import Persoon from '$lib/components/Personen/persoon.svelte';
+</script>
+
+<Persoon />
+```
 
 ## Custom properties
 

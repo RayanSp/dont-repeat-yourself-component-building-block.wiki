@@ -89,6 +89,7 @@ Code die hiervoor is gebruikt:
         }
 ```
 
+Ik ben erachter gekomen dat je met 'onMount' client-side javascript kan gebruiken binnen svelte. Gebruik je dit niet werkt je geschreven js code ook niet. 
 
 ```js
 <script>

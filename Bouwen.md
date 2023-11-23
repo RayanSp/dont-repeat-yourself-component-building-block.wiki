@@ -55,9 +55,9 @@ Verder heb ik gebruik gemaakt van een aantal custom properties, die stonden nog 
 }
 ```
 
-## Animatie
+## Progressive enhacement 
 
-Voor de beschrijving van de personen pagina heb ik een animatie gemaakt. Zodra je hovered over de titel, komt de beschrijving tevoorschijn. 
+Voor de beschrijving van de personen pagina heb ik een animatie gemaakt. Zodra je hovered over de titel, komt de beschrijving tevoorschijn. Zodra javascript uit staat zal deze animatie niet meer werken, maar wordt de titel en de beschrijving normaal weergeven. 
 
 Code die hiervoor is gebruikt:
 
@@ -76,16 +76,29 @@ Code die hiervoor is gebruikt:
 	.beschrijving_titel {
 		font-size: 22px;
 		text-align: left;
-        cursor: pointer;
+                cursor: pointer;
 	}
 
 	.beschrijving {
-        display: none;
 		font-size: 16px;
 		text-align: left;
 	}
 
-    .beschrijving_titel:hover + .beschrijving {
-        display: block;
-    }
+         .beschrijving_titel:hover + .beschrijving {
+                display: block;
+        }
+```
+
+
+```js
+<script>
+        import { onMount } from 'svelte';
+            onMount(() => {
+                const enhancedDescription = document.querySelector("#enhancedDescription");
+
+                enhancedDescription.classList.add("hide");
+        });
+
+    
+</script>
 ```

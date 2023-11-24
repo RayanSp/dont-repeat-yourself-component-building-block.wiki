@@ -103,3 +103,8 @@ Ik ben erachter gekomen dat je met 'onMount' client-side javascript kan gebruike
     
 </script>
 ```
+
+### OnMount function
+Ik heb ook iemand anders geholpen met javascript binnen svelte. Mokhtar ervaarde namelijk hetzelfde probleem, het lukte hem niet op Javascript te gebruiken om een animatie toe te voegen. Ik heb hem mijn oplossing toegestuurd en toen bleek alles makkelijker te zijn dan eerst. 
+
+<img width="500" alt="Schermafbeelding 2023-11-24 om 11 28 36" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/200c3430-0143-4880-a38e-e2d39c2c614d">

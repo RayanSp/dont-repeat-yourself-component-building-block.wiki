@@ -18,9 +18,10 @@ Als laatst heb ik een breakdown schets gemaakt van mijn variatie.
 
 **Pagina wanneer Javascript aanstaat**
 
-![Foto 29-11-2023 14 15 14](https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/34308f0d-11d6-4242-8a3b-4a5500a9c635)
+<img width="400" height="auto" alt="Schermafbeelding 2023-11-15 om 17 13 31" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/34308f0d-11d6-4242-8a3b-4a5500a9c635">
 
 
 **Pagina wanneer Javascript uitstaat**
 
-![Foto 29-11-2023 14 15 16](https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/f7acaa13-9f97-452a-ba7a-40a5f6d3e8c0)
+<img width="400" height="auto" alt="Schermafbeelding 2023-11-15 om 17 13 31" src="https://github.com/RayanSp/dont-repeat-yourself-component-building-block/assets/112861069/f7acaa13-9f97-452a-ba7a-40a5f6d3e8c0">
+
